@@ -4,4 +4,4 @@
 - Professor: https://github.com/prasouza
 - Disciplina: Dispositivos móveis
   
-- Para essa prova utilizei este projeto como base: https://github.com/Joao-faetec/Revisao-React
+- PRojeto com a revisão para esta prova: https://github.com/Joao-faetec/revisao-react-native_2025
