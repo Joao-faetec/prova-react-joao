@@ -1,4 +1,4 @@
-# Esta é minha avaliação de React Native 
+# Esta é minha avaliação de Dispositívos Móveis
 
 - Prova referente ao Mod 3 do curso de informática
 - Professor: https://github.com/prasouza
